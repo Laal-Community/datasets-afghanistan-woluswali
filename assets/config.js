@@ -34,3 +34,29 @@ window.DATASET_CONFIG = {
     type: { label: "نوع", visible: true },
   },
 };
+
+/* Page text in Pashto and English; Dari is the text above. Used by the language switch. */
+window.DATASET_CONFIG.i18n = {
+  "ps": {
+    "title": "د افغانستان د ولسوالیو ډېټاسېټ",
+    "description": "ساده او وړیا ډېټاسېټ چې د افغانستان د ۴۲۲ ولسوالیو معلومات لري: د ولسوالۍ نوم، ولایت او ډول، په درې ژبو دري، انګلیسي او پښتو؛ د وېب‌پاڼو او اپلیکېشنونو لپاره ښه.",
+    "fields": {
+      "id": "پېژند",
+      "name": "د ولسوالۍ نوم",
+      "province": "ولایت",
+      "type": "ډول",
+      "province_iso_3166_2": "د ولایت کوډ (ISO 3166-2)"
+    }
+  },
+  "en": {
+    "title": "Afghanistan Districts Dataset",
+    "description": "A simple, free dataset of Afghanistan's 422 districts: district name, province and type, in Dari, English and Pashto; ready for websites and apps.",
+    "fields": {
+      "id": "ID",
+      "name": "District",
+      "province": "Province",
+      "type": "Type",
+      "province_iso_3166_2": "Province code (ISO 3166-2)"
+    }
+  }
+};
